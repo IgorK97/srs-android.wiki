@@ -66,3 +66,16 @@ review_type_id | INTEGER FK | → review_types
 answer_type_id | INTEGER FK | → answer_types (AGAIN / HARD / GOOD / EASY)
 review_data | TEXT? | снимок scheduler_data на момент ответа
 
+3. Описание справочников
+
+Таблица | Значения
+-- | --
+deck_types | 1 REGULAR, 2 LANGUAGE
+note_types | 1 Basic, 2 Language
+fields | PK (note_type_id, ordinal), name: Basic = Front, Back; Language = Front, Back, IPA
+statuses | 1 NEW, 2 LEARNING, 3 REPETITION, 4 RELEARNING
+queues | 1 NEW, 2 LEARNING, 3 REPETITION
+review_types | 1 LEARNING, 2 REPETITION, 3 RELEARNING
+answer_types | 1 AGAIN, 2 HARD, 3 GOOD, 4 EASY
+blob_states | 1 LOCAL, 2 SYNCED, 3 REMOTE_ONLY
+entity_types | 1 NOTE, 2 CARD, 3 DECK, 4 TAG, 5 MEDIA
